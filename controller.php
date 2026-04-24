@@ -1,6 +1,6 @@
 <?php
 // Konfigurasi Database
-$host   = '127.0.0.1'; // Jika gagal coba ganti 127.0.0.1
+$host   = 'localhost'; // Jika gagal coba ganti 127.0.0.1
 $port   = '5432';
 $dbname = 'northwind';
 $user   = 'postgres';
